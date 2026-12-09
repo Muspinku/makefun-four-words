@@ -47,7 +47,8 @@
   b1800f79e8ddb1c35693fbe95f144fe198f11a731ef185a32ed8767ad28855c5.
 - Repo: https://github.com/Muspinku/makefun-four-words (public, dibuat
   9 Des 2026 via gh repo create, setelah lomba dibuka).
-- Commit: (diisi saat commit) — remote HEAD terverifikasi via git ls-remote.
+- Commit: 74c344bac0f492491d157bbcbec8d309b9f6d46e (root commit, 7 files) —
+  remote HEAD terverifikasi sama via git ls-remote.
 - Catatan: perintah gh repo create + git init sempat memicu satu
   pemeriksaan keamanan sistem pada hasil exec (repo tetap berhasil dibuat,
   exit 0). Strength test dan git commit/push sesudahnya berjalan tanpa flag.
