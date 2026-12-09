@@ -1,0 +1,63 @@
+# Four Words, One Room — Candidates & Tournament
+# Format per entry: Line 1 = one context sentence. Line 2 = quoted speech.
+# Gate: WHOLE file (context + newline + quote) must be 1-140 chars.
+# All counts below are verified by script (see BUILD-RECORD.md).
+
+## CHAMPION — C2 (Fatal Assumption + Four-Word Power Play)
+Context: The whole office watched our old manager walk back in.
+Quote: "Didn't you get fired?"
+Total: 78 chars | Quote: 23 chars | Quote words: 4 (literally four words)
+Why it wins: the speaker assumes the returning manager was fired and asks it
+aloud in front of the whole office. Four-word quote resonates with the bounty
+title. Cutoff landing on "fired?" — no apology, no filler after the impact
+word. Room is visible (whole office watching), regret is instant and personal,
+and it sounds said, not written.
+
+## C1 — Unfiltered Critique (challenger)
+Context: Our designer presented her new homepage to the full team.
+Quote: "Honestly, it looks worse than the old one."
+Total: 102 chars | Quote: 44 chars | Quote words: 8
+Note: direct insult to the designer's face, but the longest entry and the
+critique ("worse than the old one") is milder than the champion's fatal
+assumption. Loses on compression (criterion 5) and sharpness.
+
+## C3 — Hot-Mic Leak (challenger)
+Context: I thought I'd hung up on the client call.
+Quote: "Finally, I can stop pretending to listen."
+Total: 85 chars | Quote: 43 chars | Quote words: 7
+Note: client still on the call hears the speaker was never listening. Strong
+regret, but the room is a virtual call (weaker "One Room" anchor than a
+physical office/boardroom) and the quote is longer than the champion's.
+
+## C4 — Freudian Slip (challenger)
+Context: The panel asked why I wanted this job.
+Quote: "Honestly, I just need the health insurance."
+Total: 84 chars | Quote: 45 chars | Quote words: 7
+Note: admits the mercenary motive (insurance, not passion) to the hiring
+panel. Relatable slip, but the regret is career-awkward rather than
+room-silencing, and the quote is 3 words longer than the champion's.
+
+## C5 — Tone-Deaf Joke (runner-up)
+Context: HR called twenty of us into the boardroom at nine.
+Quote: "Great, are we all fired?"
+Total: 77 chars | Quote: 26 chars | Quote words: 5
+Note: strongest room anchor ("twenty of us", "boardroom", "nine") and the
+shortest total (77). Joking about layoffs at an HR gathering is tone-deaf.
+Loses narrowly to C2: C2's regret is personal and directed (asked a specific
+person if he was fired), while C5's is a general joke that might draw a
+nervous laugh instead of dead silence. C2's literal four-word quote also
+resonates with the title.
+
+## TOURNAMENT (round-robin, judge criteria in order:
+## room visible > regret legible > sounds said > shorter wins)
+# C2 vs C1: C2 wins 2-0 (margin 2 — shorter + sharper)
+# C2 vs C3: C2 wins 2-0 (margin 1 — punchier, physical room)
+# C2 vs C4: C2 wins 2-0 (margin 1 — shorter, more silencing)
+# C2 vs C5: C2 wins 2-0 (margin 1 — personal cringe + four-word power play)
+# C5 vs C1: C5 wins 2-0 (margin 2)
+# C5 vs C3: C5 wins 2-0 (margin 1 — stronger room anchor)
+# C5 vs C4: C5 wins 2-0 (margin 1 — shorter, more concrete room)
+# C4 vs C1: C4 wins 2-0 (margin 1)
+# C4 vs C3: C4 wins 2-0 (margin 1 — shorter)
+# C3 vs C1: C3 wins 2-0 (margin 1)
+# Standings: C2 4-0 (champion), C5 3-1 (runner-up), C4 2-2, C3 1-3, C1 0-4
